@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "memsim"
+version = "3.0.0"
+description = "Configurable cache / TLB / virtual-memory hierarchy simulator"
+requires-python = ">=3.8"
+dependencies = ["streamlit>=1.32", "pandas>=2.0", "plotly>=5.18", "reportlab>=4.0"]
+
+[project.optional-dependencies]
+plots = ["matplotlib"]
+
+[project.scripts]
+memsim = "memsim.cli:main"
+
+[tool.setuptools]
+packages = ["memsim"]
